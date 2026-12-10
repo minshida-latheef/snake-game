@@ -16,7 +16,7 @@ A classic, dark-mode Snake arcade game built with vanilla HTML, CSS, and JavaScr
 
 \- \*\*Instant Restart:\*\* Reset and start a new round with a single click.
 
-
+[click to view]( https://minshida-latheef.github.io/snake-game/)
 
 \## Getting Started
 
