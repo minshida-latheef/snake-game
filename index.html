@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonSnake | Classic Arcade Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header>
+      <h1>NeonSnake</h1>
+      <div class="scores">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Best: <strong id="best-score">0</strong></span>
+      </div>
+    </header>
+
+    <canvas id="game-canvas" width="360" height="360"></canvas>
+
+    <div class="mobile-controls">
+      <button data-dir="UP">▲</button>
+      <div class="mid-row">
+        <button data-dir="LEFT">◀</button>
+        <button data-dir="DOWN">▼</button>
+        <button data-dir="RIGHT">▶</button>
+      </div>
+    </div>
+
+    <button id="restart-btn" class="primary">Restart Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
